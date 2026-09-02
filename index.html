@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Politique de confidentialité — Crystal Bounce</title>
+<meta name="description" content="Politique de confidentialité du jeu mobile Android Prismyne.">
+<link rel="canonical" href="https://devjonathan1999-del.github.io/prismyne-privacy/">
+<title>Politique de confidentialité — Prismyne</title>
 <style>
   :root {
     --bg: #0a0e1a;
@@ -34,6 +36,7 @@
   }
   h1 {
     font-size: 28px;
+    line-height: 1.25;
     margin: 0 0 8px;
     color: #fff;
   }
@@ -62,6 +65,11 @@
   a {
     color: var(--accent);
     text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
   }
   .box {
     background: var(--panel);
@@ -88,102 +96,257 @@
     font-size: 13px;
     text-align: center;
   }
+  @media (max-width: 520px) {
+    .wrap { padding: 36px 18px 56px; }
+    h1 { font-size: 24px; }
+    h2 { margin-top: 32px; }
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
 
   <header>
-    <h1>Politique de confidentialité — Crystal Bounce</h1>
-    <p class="subtitle">Éditeur : Jonathan · Dernière mise à jour : 14 août 2026</p>
+    <h1>Politique de confidentialité — Prismyne</h1>
+    <p class="subtitle">Éditeur et responsable du traitement : Jonathan · Dernière mise à jour : 2 septembre 2026</p>
   </header>
 
   <p>
-    Cette page décrit quelles données sont collectées lors de l'utilisation de
-    l'application mobile <strong>Crystal Bounce</strong>, et comment elles sont
-    traitées. Nous avons cherché à limiter cette collecte au strict minimum
-    nécessaire au fonctionnement du jeu.
+    La présente politique décrit la manière dont le jeu mobile Android
+    <strong>Prismyne</strong> traite les informations liées à ses utilisateurs.
+    Elle s'applique à l'application identifiée par le nom de package
+    <strong>com.jonathan.crystalbounce</strong>.
+  </p>
+  <p>
+    Pour les traitements effectués sous sa responsabilité directe, le
+    responsable du traitement est Jonathan, éditeur de Prismyne, joignable à
+    l'adresse indiquée en bas de cette page. Les services tiers mentionnés
+    ci-dessous peuvent agir selon leurs propres rôles et politiques de
+    confidentialité.
   </p>
 
-  <h2>Aucun compte requis</h2>
+  <h2>1. Aucun compte requis</h2>
   <p>
-    Crystal Bounce ne demande ni compte, ni adresse email, ni identifiant, ni
-    connexion d'aucune sorte. Le jeu est jouable intégralement dès
-    l'installation, sans inscription.
+    Prismyne ne nécessite pas la création d'un compte. Le jeu ne demande pas
+    directement votre nom, votre adresse postale, votre numéro de téléphone,
+    votre adresse e-mail ou vos coordonnées bancaires.
   </p>
 
-  <h2>Données de progression du jeu</h2>
+  <h2>2. Données de progression du jeu</h2>
   <p>
-    Votre progression (niveau, ressources, améliorations, paramètres) est
-    enregistrée <strong>uniquement en local, sur votre appareil</strong>. Cette
-    sauvegarde n'est jamais transmise à un serveur, ni à l'éditeur, ni à un
-    tiers. Elle est supprimée si vous désinstallez l'application ou effacez
-    les données de l'application depuis les réglages de votre appareil.
+    Les données nécessaires au fonctionnement et à la sauvegarde de votre
+    partie sont principalement enregistrées localement sur votre appareil.
+    Elles peuvent notamment comprendre :
+  </p>
+  <ul>
+    <li>votre niveau, vos ressources et votre progression ;</li>
+    <li>vos améliorations, vos balles et leurs évolutions ;</li>
+    <li>vos paramètres et bonus débloqués ;</li>
+    <li>les informations nécessaires au calcul de la progression hors ligne.</li>
+  </ul>
+  <p>
+    Prismyne n'exploite pas de serveur destiné à recevoir cette sauvegarde.
+    Si la sauvegarde Android est activée sur votre appareil, le service de
+    sauvegarde du système peut toutefois copier tout ou partie de ces données
+    locales vers le compte Google associé à l'appareil. Cette copie peut servir
+    à restaurer votre progression après une réinstallation ou sur un autre
+    appareil. Vous pouvez gérer ce mécanisme depuis les réglages de sauvegarde
+    d'Android ou de votre compte Google.
   </p>
 
-  <h2>Achats intégrés</h2>
+  <h2>3. Publicités récompensées</h2>
   <p>
-    Crystal Bounce propose des achats optionnels via <strong>Google Play
-    Billing</strong>. Ces achats sont intégralement traités par Google : nous
-    ne recevons ni ne stockons vos informations de paiement (numéro de carte,
-    coordonnées bancaires). Consultez la
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">politique de confidentialité de Google</a>
-    pour savoir comment Google traite ces données.
+    Prismyne utilise Google AdMob afin de proposer des vidéos récompensées
+    facultatives. Le joueur choisit de lancer une vidéo en échange d'un bonus
+    temporaire dans le jeu.
+  </p>
+  <p>Le SDK Google Mobile Ads peut notamment collecter ou partager :</p>
+  <ul>
+    <li>l'adresse IP de l'appareil, pouvant servir à estimer une localisation générale ;</li>
+    <li>l'identifiant publicitaire Android, l'identifiant App Set et d'autres identifiants d'appareil ou de compte applicables ;</li>
+    <li>les interactions avec l'application et les publicités, comme les lancements, appuis et vues de vidéos ;</li>
+    <li>des informations de diagnostic et de performances ;</li>
+    <li>des informations utilisées pour la diffusion publicitaire, la mesure, l'analyse et la prévention de la fraude.</li>
+  </ul>
+  <p>
+    Ces données sont traitées par Google et ses partenaires conformément à
+    leurs propres politiques. Les données transmises par le SDK Google Mobile
+    Ads sont chiffrées en transit.
   </p>
   <div class="box">
-    Les achats proposés sont des débloquages permanents (production hors
-    ligne, boosts de jeu). Aucun abonnement, aucune donnée personnelle n'est
-    nécessaire pour les effectuer au-delà de ce que Google Play requiert déjà
-    pour tout achat sur le Play Store.
+    <strong>En savoir plus :</strong>
+    <ul>
+      <li><a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure?hl=fr" target="_blank" rel="noopener noreferrer">Déclaration des données Google Mobile Ads</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener noreferrer">Utilisation des données par Google sur les applications partenaires</a></li>
+      <li><a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Google</a></li>
+    </ul>
   </div>
 
-  <h2>Publicités récompensées</h2>
+  <h2>4. Consentement publicitaire</h2>
   <p>
-    L'application peut proposer de visionner des publicités vidéo optionnelles
-    en échange de bonus de jeu temporaires, via un service publicitaire tiers
-    (Google AdMob). Ce service peut collecter certaines données techniques
-    (identifiant publicitaire de l'appareil, données d'interaction avec la
-    publicité, informations générales sur l'appareil) à des fins d'affichage
-    et de mesure des publicités. Ces publicités sont toujours optionnelles :
-    aucune n'est jamais diffusée sans action explicite de votre part.
+    Prismyne utilise Google User Messaging Platform (UMP) pour recueillir et
+    gérer les choix de confidentialité lorsque cela est requis, notamment dans
+    l'Espace économique européen, au Royaume-Uni et en Suisse. Selon les choix
+    disponibles et la réglementation applicable, vous pouvez accepter ou
+    refuser certaines utilisations de vos données pour la publicité
+    personnalisée.
   </p>
   <p>
-    Pour en savoir plus sur le traitement de ces données, consultez la
-    <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">politique de données d'AdMob</a>.
-  </p>
-
-  <h2>Enfants</h2>
-  <p>
-    Crystal Bounce ne s'adresse pas spécifiquement à un public d'enfants de
-    moins de 13 ans et ne collecte sciemment aucune donnée personnelle
-    concernant des enfants.
+    Lorsque les outils Google le permettent, vos choix peuvent être consultés
+    ou modifiés ultérieurement depuis l'entrée <strong>Confidentialité pub</strong>
+    dans les options de Prismyne. Un refus n'empêche pas nécessairement toute
+    publicité : des annonces limitées ou non personnalisées peuvent être
+    proposées selon les règles applicables et les possibilités offertes par
+    Google.
   </p>
 
-  <h2>Vos droits</h2>
+  <h2>5. Achats intégrés</h2>
   <p>
-    Aucune donnée personnelle identifiable n'étant collectée ou stockée par
-    l'éditeur (voir sections ci-dessus), il n'existe pas de compte ou de
-    profil à modifier ou supprimer de notre côté. Pour toute question relative
-    à vos données au sens du RGPD (droit d'accès, de rectification, de
-    suppression), vous pouvez néanmoins nous contacter à l'adresse ci-dessous.
+    Prismyne propose des achats intégrés facultatifs et permanents par
+    l'intermédiaire de Google Play Billing. Google traite le paiement ;
+    Prismyne ne collecte ni ne stocke directement votre numéro de carte ou vos
+    coordonnées bancaires.
+  </p>
+  <p>
+    L'application peut recevoir les informations techniques nécessaires pour
+    confirmer, attribuer et restaurer un achat, notamment l'identifiant du
+    produit, l'état de l'achat et un jeton technique associé. Ces informations
+    sont utilisées uniquement pour assurer le fonctionnement des achats
+    intégrés et restaurer les droits correspondants.
   </p>
 
-  <h2>Modifications de cette politique</h2>
+  <h2>6. Fournisseurs tiers</h2>
+  <p>Les principaux fournisseurs susceptibles de traiter des données sont :</p>
+  <ul>
+    <li>Google AdMob, pour la diffusion et la mesure des publicités ;</li>
+    <li>Google User Messaging Platform, pour la gestion des choix de confidentialité ;</li>
+    <li>Google Play, pour la distribution de l'application et les achats intégrés.</li>
+    <li>le service de sauvegarde Android/Google, lorsqu'il est activé par l'utilisateur, pour copier et restaurer les données locales du jeu.</li>
+  </ul>
   <p>
-    Cette politique peut être mise à jour, notamment en cas d'ajout de
-    nouvelles fonctionnalités au jeu. La date de dernière mise à jour est
-    indiquée en haut de cette page.
+    Prismyne ne vend pas les données personnelles de ses utilisateurs. Les
+    fournisseurs ci-dessus peuvent traiter certaines informations depuis
+    différents pays, conformément à leurs propres engagements et aux
+    mécanismes légaux applicables.
+  </p>
+
+  <h2>7. Finalités du traitement</h2>
+  <p>Les informations décrites dans cette politique peuvent servir à :</p>
+  <ul>
+    <li>faire fonctionner le jeu et sauvegarder votre progression ;</li>
+    <li>restaurer une sauvegarde système lorsque cette fonction est activée sur l'appareil ;</li>
+    <li>calculer la progression hors ligne ;</li>
+    <li>attribuer les récompenses obtenues après une vidéo ;</li>
+    <li>gérer et restaurer les achats intégrés ;</li>
+    <li>afficher et mesurer les publicités ;</li>
+    <li>assurer la sécurité et prévenir les fraudes ou abus ;</li>
+    <li>respecter les obligations légales applicables.</li>
+  </ul>
+
+  <h2>8. Bases juridiques</h2>
+  <p>
+    Selon le traitement concerné et la réglementation applicable, Prismyne
+    s'appuie sur :
+  </p>
+  <ul>
+    <li>l'exécution du service demandé par l'utilisateur, pour fournir le jeu et attribuer les achats sollicités ;</li>
+    <li>le consentement, lorsqu'il est requis, pour certaines utilisations publicitaires et la personnalisation des annonces ;</li>
+    <li>l'intérêt légitime à assurer la sécurité, la fiabilité, la mesure technique et la prévention de la fraude, lorsque cet intérêt ne prévaut pas sur vos droits ;</li>
+    <li>le respect d'obligations légales, notamment lorsqu'une demande relative à vos droits doit être traitée.</li>
+  </ul>
+  <p>
+    Les données de progression qui restent exclusivement sur l'appareil ne sont
+    pas consultées par l'éditeur. Les fournisseurs tiers déterminent également
+    leurs propres bases juridiques pour les traitements qu'ils réalisent sous
+    leur responsabilité.
+  </p>
+
+  <h2>9. Conservation et suppression</h2>
+  <p>
+    Les données de progression présentes sur l'appareil peuvent être supprimées
+    en effaçant les données de Prismyne dans les paramètres Android ou en
+    désinstallant l'application. Cette action ne supprime pas nécessairement
+    immédiatement une copie déjà créée par le service de sauvegarde du système.
+    La disponibilité, la conservation et la suppression de cette copie sont
+    gérées par Android, les réglages de sauvegarde de votre compte Google et les
+    politiques de conservation de Google. Les autres données traitées
+    directement par Google sont également conservées selon ses propres
+    politiques.
+  </p>
+
+  <h2>10. Sécurité</h2>
+  <p>
+    Des mesures raisonnables sont mises en œuvre pour limiter l'accès non
+    autorisé, la modification ou la perte des données utilisées directement
+    par Prismyne. Aucune méthode de transmission ou de stockage informatique
+    ne peut toutefois garantir une sécurité absolue.
+  </p>
+
+  <h2>11. Données des enfants</h2>
+  <p>
+    Prismyne ne s'adresse pas spécifiquement aux enfants de moins de 13 ans et
+    ne cherche pas à collecter volontairement des informations permettant de
+    les identifier personnellement. Si vous êtes parent ou représentant légal
+    et pensez qu'un enfant nous a transmis directement des données
+    personnelles, contactez-nous afin que la situation puisse être examinée.
+  </p>
+
+  <h2>12. Vos droits et demandes de contact</h2>
+  <p>
+    Selon votre lieu de résidence et la réglementation applicable, vous pouvez
+    disposer de droits d'accès, de rectification, d'effacement, de limitation,
+    d'opposition, de portabilité et de retrait du consentement. Prismyne ne
+    créant pas de compte utilisateur et les sauvegardes étant principalement
+    locales, certaines demandes peuvent être satisfaites directement en
+    supprimant les données de l'application.
+  </p>
+  <p>
+    Pour toute demande concernant des données traitées directement par
+    Prismyne, utilisez l'adresse de contact ci-dessous. Pour les informations
+    traitées directement par Google, vous devrez peut-être utiliser les outils
+    de compte et de confidentialité proposés par Google.
+  </p>
+  <p>
+    Si vous nous écrivez, votre adresse e-mail, le contenu de votre message et
+    les informations que vous choisissez de transmettre sont utilisés pour
+    répondre à votre demande et, si nécessaire, respecter nos obligations
+    légales. Ces échanges sont conservés le temps nécessaire au traitement de
+    la demande, puis uniquement pendant la durée utile pour établir son suivi
+    ou satisfaire une obligation légale, avant suppression.
+  </p>
+
+  <h2>13. Réclamation</h2>
+  <p>
+    Si vous résidez dans l'Union européenne, vous pouvez introduire une
+    réclamation auprès de l'autorité de protection des données compétente. En
+    France, vous pouvez consulter le site de la
+    <a href="https://www.cnil.fr/" target="_blank" rel="noopener noreferrer">Commission nationale de l'informatique et des libertés (CNIL)</a>.
+  </p>
+
+  <h2>14. Services externes</h2>
+  <p>
+    Certaines publicités ou fonctionnalités peuvent conduire vers des sites,
+    services ou applications exploités par des tiers. Prismyne n'est pas
+    responsable de leurs pratiques de confidentialité ; consultez leurs
+    propres politiques avant de leur communiquer des informations.
+  </p>
+
+  <h2>15. Modifications de cette politique</h2>
+  <p>
+    Cette politique peut être mise à jour pour refléter de nouvelles
+    fonctionnalités, des modifications des services utilisés ou des évolutions
+    réglementaires. La date indiquée en haut de la page sera alors actualisée.
   </p>
 
   <div class="contact">
-    <p style="margin:0 0 6px; color: var(--text-dim); font-size: 14px;">Une question ?</p>
+    <p style="margin:0 0 6px; color: var(--text-dim); font-size: 14px;">Une question ou une demande ?</p>
     <a href="mailto:dev.jonathan1999@gmail.com">dev.jonathan1999@gmail.com</a>
   </div>
 
   <footer>
-    Crystal Bounce — Jonathan
+    Prismyne — Jonathan · com.jonathan.crystalbounce
   </footer>
 
-</div>
+</main>
 </body>
 </html>
